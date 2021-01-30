@@ -1,5 +1,3 @@
-# Introducción
-
 Bienvenido al repositorio ApuntesTeleco_2.
 
 :^)
